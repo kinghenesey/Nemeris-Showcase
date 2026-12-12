@@ -18,6 +18,14 @@ Set within the VIOMAX science-fiction universe.
 
 ---
 
+<div align="center">
+
+<img src="screenshots/01_accord_central_aerial.jpg" width="100%" alt="Nemeris Accord Central aerial overview"/>
+
+*Accord Central — Development prototype*
+
+</div>
+
 ## Overview
 
 Nemeris: Accord City is an independent 3D world development
@@ -252,24 +260,114 @@ not be interpreted as currently implemented functionality.
 
 ---
 
-## Screenshots
+## Visual Showcase
 
-Development screenshots will be added to the
-`screenshots/` directory as the project progresses.
+The following development screenshots document the
+current state of Nemeris: Accord City, including its
+urban architecture, infrastructure, specialized
+facilities and environmental development.
 
-The visual showcase will document:
+> All images are development captures and do not
+> represent final production-quality artwork.
 
-- Accord Central
-- Citywide architecture
-- District development
-- Transportation infrastructure
-- Environmental details
-- Procedural generation results
+### City Overview & Civic Architecture
 
-All screenshots represent work in progress unless
-otherwise specified.
+| Accord Central | Accord Central Forum |
+|:---:|:---:|
+| ![Accord Central](screenshots/01_accord_central_aerial.jpg) | ![Accord Central Forum](screenshots/13_accord_central_forum.jpg) |
+
+| City Map | Accord Seal |
+|:---:|:---:|
+| ![City Map](screenshots/14_city_map.jpg) | ![Accord Seal](screenshots/16_accord_seal_v2.jpg) |
+
+### Urban Districts
+
+| Meridian | Novaris |
+|:---:|:---:|
+| ![Meridian](screenshots/02_meridian.jpg) | ![Novaris](screenshots/03_novaris.jpg) |
+
+| Verdant | Cultural District |
+|:---:|:---:|
+| ![Verdant](screenshots/04_verdant.jpg) | ![Cultural District](screenshots/05_cultural.jpg) |
+
+| Medical & Health | Education |
+|:---:|:---:|
+| ![Medical](screenshots/06_medical.jpg) | ![Education](screenshots/07_education.jpg) |
+
+| Frontier | Forge |
+|:---:|:---:|
+| ![Frontier](screenshots/10_frontier.jpg) | ![Forge](screenshots/11_forge.jpg) |
+
+| Helix | Novaris Exterior Garage |
+|:---:|:---:|
+| ![Helix](screenshots/12_helix.jpg) | ![Exterior Garage](screenshots/26_exterior_garage_novaris.jpg) |
+
+### Transportation & Infrastructure
+
+| Central Interchange | Spaceport |
+|:---:|:---:|
+| ![Central Interchange](screenshots/08_central_interchange.jpg) | ![Spaceport](screenshots/09_spaceport.jpg) |
+
+| Transit Terminal Interface | Civic Station Protected Gallery |
+|:---:|:---:|
+| ![Transit Terminal](screenshots/15_transit_terminal_menu.jpg) | ![Civic Station](screenshots/20_civic_station_protected_gallery.jpg) |
+
+| Pressurised Shuttle | Novaris Airfield |
+|:---:|:---:|
+| ![Shuttle](screenshots/21_spaceport_pressurised_shuttle.jpg) | ![Airfield](screenshots/27_airfield_novaris.jpg) |
+
+### Strategic & Specialized Facilities
+
+| Military Zone Approach | Bastion Dome |
+|:---:|:---:|
+| ![Military Zone](screenshots/22_military_zone_approach.jpg) | ![Bastion Dome](screenshots/23_bastion_dome_four_pods.jpg) |
+
+| Pod Docking Deck | Military Spacecraft Complex |
+|:---:|:---:|
+| ![Docking Deck](screenshots/24_pod_docking_deck.jpg) | ![Spacecraft Complex](screenshots/25_military_spacecraft_complex.jpg) |
+
+### Underground Environments
+
+| Cave Exterior | Cave Entrance |
+|:---:|:---:|
+| ![Cave Exterior](screenshots/28_cave_exterior.jpg) | ![Cave Entrance](screenshots/29_cave_entrance_approach.jpg) |
+
+<div align="center">
+
+<img src="screenshots/31_cave_massive_chamber.jpg" width="100%" alt="Underground cave chamber"/>
+
+*Massive underground chamber*
+
+</div>
+
+### Atmospheric Development
+
+<div align="center">
+
+<img src="screenshots/34_dust_heavy.jpg" width="100%" alt="Heavy Martian dust conditions"/>
+
+*Heavy dust conditions — Martian atmospheric development*
+
+</div>
 
 ---
+
+### Development Gallery Information
+
+| Attribute | Details |
+|---|---|
+| Total development images | 28 |
+| Environment | Nemeris: Accord City |
+| Engine | Godot 4 |
+| Renderer | GL Compatibility |
+| Visual direction | Detailed low-poly science fiction |
+| Development stage | Prototype |
+| Image type | Development screenshots |
+
+[Browse the complete screenshot collection](screenshots/)
+
+---
+
 
 ## Development Roadmap
 
